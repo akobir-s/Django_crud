@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Product</title>
+</head>
+<body>
+    <h1>Update Product </h1>
+    
+    <form method='post' >
+        {% csrf_token %}
+        <label >Are u sure u want to delete this product {{product.name}}</label> <br>  
+        
+        <button style="color: red;" type="submit">Delete product</button>
+        <a href="{% url "product_list" %}">Cancel</a>
+    </form>
+</body>
+</html>

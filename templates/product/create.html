@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Product</title>
+</head>
+<body>
+    <h1>Create Product </h1>
+    
+    <form method='post' >
+        {% csrf_token %}
+        <label for="name">Product name</label> <br>  
+        <input name="name" type="text" placeholder="Product name..." required> <br> <br>
+
+        <label for="price">Product price</label> <br> 
+        <input name="price" type="number" min="0" placeholder="45.." required> <br> <br>
+
+        <label for="stock">Product stock</label> <br> 
+        <input name="stock" type="number" min="0" placeholder="Product stock (2 - 5)" required> <br> <br>
+        <button type="submit">Save product</button>
+    </form>
+    <a href="{% url "product_list" %}">Back to products</a>
+</body>
+</html>
